@@ -85,6 +85,7 @@ A curated list of awesome Ash Framework extensions, layers and resources.
 - [Red](https://github.com/dewetblomerus/red) - Practice spelling Red Words.
 - [Orca Site](https://github.com/orcasound/orcasite) - Orca Live-listening web app.
 - [Tuesday](https://github.com/devcarrots/tuesday) - Project management app built with Ash accompanying the book "Domain Modeling with Ash Framework". 
+- [Firmowid](https://github.com/Alergeek-Ventures/firmowid) - Open-source invoicing, bank matching and time tracking app for small companies in Poland, running in production on Ash and Phoenix LiveView.
 
 ## Tutorials
 
